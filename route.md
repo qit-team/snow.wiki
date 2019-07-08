@@ -38,6 +38,6 @@ someGroup := router.Group("/someGroup")
    }
 ```
 
-### 更多内容请查看gin官方文档
+### gin官方文档
 https://github.com/gin-gonic/gin
 
