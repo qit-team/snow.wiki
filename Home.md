@@ -26,4 +26,3 @@ Welcome to the snow wiki!
   - [队列](https://github.com/qit-team/snow/wiki/queue)
   - [日志](https://github.com/qit-team/snow/wiki/logger)
 - [【测试相关】](https://github.com/qit-team/snow/wiki/test)
-- [【调试相关】](https://github.com/qit-team/snow/wiki/debug)
