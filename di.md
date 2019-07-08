@@ -1,7 +1,7 @@
 ## 简介
 对象交给容器控制，对象与对象之间松耦合。
  
-## 代码设计
+## 容器设计
 ```
 // 注册单例对象
 func (p *Container) SetSingleton(name string, singleton interface{}) {
