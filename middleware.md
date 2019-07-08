@@ -13,7 +13,7 @@ app/http/middlewares
  
 示例代码
 ```golang
-func TokenHanlder(c *gin.Context)  {
+func TokenHandler(c *gin.Context)  {
    //before request
    CheckToken()//检测请求中的token是否合法
 
