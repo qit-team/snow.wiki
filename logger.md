@@ -14,7 +14,7 @@ LogHandler = "file"
 ## 日志输出目录
 当输出方式为文件，可通过配置文件的参数控制：
 ```toml
-LogDir = "/go/src/git.qufenqi.com/golang/snow/logs"
+LogDir = "/go/src/github.com/qit-team/snow/logs"
 ```
 ## 日志输出文件
 按照天级别滚动存储，文件名格式为snow.YYYYMMDD.log
