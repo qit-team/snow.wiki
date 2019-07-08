@@ -1,5 +1,5 @@
 ## 简介
-Queue Worker是自己实现的队列调度服务，因为在开源的作品发现基本都是耦合了redis队列服务的，不太符合业务的需求。作为组件服务，需要抽象一种非侵入式的queue接口设计，由业务方注入实现了queue接口的驱动，比如redis、alimns、kafka、rabbitMQ。目前只实现了redis和alimns，其他后续看业务使用场景再封装。
+Queue Worker是自己实现的队列调度服务，因为在开源的作品发现基本都是耦合了redis队列服务的，不太符合业务的需求。作为组件服务，需要抽象一种非侵入式的queue接口设计，由业务方注入实现了queue接口的驱动，比如redis、alimns、kafka、rabbitMQ。目前只实现了redis和alimns，其他后续看业务使用场景可扩展。
 
 ## 启动服务
 ```shell
@@ -9,7 +9,7 @@ build/bin/snow -a job
 app/job
  
 ## 注册Worker
-在RegisterWorker函数内注册需要执行的Worker，目前提供以下两种方式进行注册。
+在RegisterWorker函数内注册需要执行的Worker，目前提供以下两种方式进行注册。具体Worker的业务逻辑需要注意，需要保证业务逻辑是同步阻塞的，如果需要进行并发，需要阻塞等待所有的并发结束，否则无法控制worker执行的并发数。
 ### AddFunc
 第一个参数为topic,第二个参数为回调函数，第三个为worker的并发数[可选，未设置使用默认并发数]
 ```golang
