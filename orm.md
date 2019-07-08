@@ -2,12 +2,12 @@
 ## 简介
 目前数据库使用开源的ORM组件库：XORM。
  
-## models层规划
-* app/models/model.go 基础Moel层，业务Mode层会继承它。
-* app/models/xxxmodel/xxx.go 业务Model层，继承基础Model层。
- 
 ## 目录
 pkg/db
+
+## model层规划
+* app/models/model.go 基础Moel层，业务Mode层会继承它。
+* app/models/xxxmodel/xxx.go 业务Model层，继承基础Model层。
  
 ## 注入DB对象
 要求必须先注入再获取，提供资源复用，不要直接调用New去重复实例化资源。
