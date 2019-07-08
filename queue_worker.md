@@ -25,8 +25,8 @@ func test(task work.Task) (work.TaskResult) {
 //test函数输入输出同上
 job.AddWorker("topic:test2", &work.Worker{Call: work.MyWorkerFunc(test), MaxConcurrency: 1})
 ```
-## 添加Queue队列
-队列调取要跑起来需要去拉取Queue的数据，只要实现了如下Queue接口的定义，都可以进行Queue注入。
+## Queue驱动
+队列调度要跑起来需要去拉取Queue驱动的数据，只要实现了如下Queue接口的定义，都可以进行Queue驱动注入。
 ### Queue接口
 ```golang
 type Queue interface {
@@ -36,13 +36,13 @@ type Queue interface {
    BatchEnqueue(ctx context.Context, key string, messages []string, args ...interface{}) (isOk bool, err error)
 }
 ```
-### 获取Queue
+### 获取Queue驱动
 目前框架已经集成好Queue的组件，可以直接使用。
 ```golang
 ## 第一个参数为依赖注入的别名，第二个参数为驱动类型（目前支持redis和alimns）
 q, err := queue.GetInstance(redis.SingletonMain, queue.DriverTypeRedis)
 ```
-### 注入Queue
+### 注入Queue驱动
 针对topic设置相关的queue
 ```golang
 job.AddQueue(q, "topic:test1", "topic:test2")
