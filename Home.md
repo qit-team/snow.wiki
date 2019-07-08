@@ -8,7 +8,7 @@ Welcome to the snow wiki!
   - [包依赖管理](https://github.com/qit-team/snow/wiki/package)
   - [部署](https://github.com/qit-team/snow/wiki/deploy)
 - 【核心架构】
-  - [框架脉络](https://github.com/qit-team/snow/wiki/detail)
+  - [框架脉络](https://github.com/qit-team/snow/wiki/core)
   - [服务容器](https://github.com/qit-team/snow/wiki/di)
 - 【基础功能】
   - [路由](https://github.com/qit-team/snow/wiki/route)
