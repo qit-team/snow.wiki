@@ -14,7 +14,7 @@ cd $GOPATH/src
 # 进入新项目的仓库地址+空间目录
 cd my-github/my-space
 # 下载源码包，保存为新项目名
-git clone git@github.com/qit-team/snow.git my-project
+git clone git@github.com:qit-team/snow.git my-project
 # 进入项目根目录
 cd my-project
 # 替换为新项目的包命名空间
