@@ -28,7 +28,7 @@ cp .env.example .env
 sh build/shell/build.sh
 ```
 
-## 启动服务
+## 启动
 
 ### 本机
 ```shell
