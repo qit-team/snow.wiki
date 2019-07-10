@@ -51,6 +51,7 @@ HTTP服务监听处理的信号量：
   - 子进程监听父进程的socket，这个时候父进程和子进程都可以接收请求
   - 子进程启动成功之后，父进程停止接收新的连接，等待旧连接处理完成（或超时）
   - 父进程退出，重启完成
+- SIGUSR2：will trigger hammerTime [快捷链接](https://github.com/fvbock/endless#hammer-time)
 
 队列调度服务监听处理的信号量：  
 - SIGTERM：将服务设为关闭状态，等待旧任务结束后再退出（或超时）
