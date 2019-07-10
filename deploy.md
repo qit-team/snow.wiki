@@ -43,7 +43,7 @@ build/bin/snow -c stop #通过-a参数指定关闭的模式类型 http/队列/�
 build/bin/snow -c restart 
 ```
 
-## 信号量
+## 信号量处理
 HTTP服务监听处理的信号量：  
 - SIGTERM：等待请求中的连接结束后，平滑关闭
 - SIGINT：等待请求中的连接结束后，平滑关闭
