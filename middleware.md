@@ -7,7 +7,7 @@
 app/http/middlewares
 
 ## 执行流程
-入口->中间1->中间件2->...->控制器
+入口->中间件1(before)->中间件N(before)->控制器->中间件N(after)->中间件1(after)—>结束
 
 ## 中间件定义
  
