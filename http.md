@@ -11,5 +11,5 @@ http服务会监听如下的信号: SIGHUP、SIGUSR1、SIGUSR2、SIGINT、SIGTER
   - 子进程监听父进程的socket，这个时候父进程和子进程都可以接收请求
   - 子进程启动成功之后，父进程停止接收新的连接，等待旧连接处理完成（或超时）
   - 父进程退出，重启完成
-- SIGUSR2：will trigger hammerTime
+- SIGUSR2：will trigger hammerTime [快捷链接](https://github.com/fvbock/endless#hammer-time)
 - SIGUSR1和SIGTSTP：监听的信号，但是应用不做任何处理。
