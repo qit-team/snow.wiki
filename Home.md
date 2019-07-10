@@ -18,6 +18,7 @@ Welcome to the snow wiki!
 - 【数据库】
   - [ORM](https://github.com/qit-team/snow/wiki/orm)
 - 【组件与服务】
+  - [HTTP服务](https://github.com/qit-team/snow/wiki/http)
   - [队列调度](https://github.com/qit-team/snow/wiki/queue_worker)
   - [任务调度](https://github.com/qit-team/snow/wiki/cron)
   - [Redis](https://github.com/qit-team/snow/wiki/redis)
