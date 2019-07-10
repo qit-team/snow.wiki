@@ -1,5 +1,5 @@
 ## HTTP服务
-http服务是基于[gin](https://github.com/gin-gonic/gin)框架实现的，同时整合[endless](github.com/fvbock/endless)实现http服务的平滑重启和平滑关闭。
+http服务是基于[gin](https://github.com/gin-gonic/gin)框架实现的，同时整合[endless](https://github.com/fvbock/endless)实现http服务的平滑重启和平滑关闭。
 
 ## 信号量处理
 http服务会监听如下的信号: SIGHUP、SIGUSR1、SIGUSR2、SIGINT、SIGTERM和SIGTSTP。
