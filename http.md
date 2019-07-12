@@ -13,3 +13,15 @@ http服务会监听如下的信号: SIGHUP、SIGUSR1、SIGUSR2、SIGINT、SIGTER
   - 父进程退出，重启完成
 - SIGUSR2：will trigger hammerTime [快捷链接](https://github.com/fvbock/endless#hammer-time)
 - SIGUSR1和SIGTSTP：监听的信号，但是应用不做任何处理。
+
+## 命令行给服务传递信号
+
+### 平滑关闭
+```
+build/bin/snow -a api -k stop
+```
+
+### 平滑重启
+```
+build/bin/snow -a api -k restart
+```
