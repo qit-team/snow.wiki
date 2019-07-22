@@ -43,6 +43,8 @@ snow -h
 ```shell
 snow new {ProjectName} 
 # 可选参数
--d 指定项目的基础目录,最终项目的根目录：指定的基础目录+ProjectName。不指定时默认基础目录为当前用户所在目录。
--m 指定项目的ModuleName,可以理解为就是go.mod里面的ModuleName。不指定时默认ModuelName=ProjectName。
+-d 指定项目的基础目录,最终项目的根目录：指定的基础目录+ProjectName。  
+   不指定时默认基础目录为当前用户所在目录。
+-m 指定项目的ModuleName,可以理解为就是go.mod里面的ModuleName。  
+   不指定时默认ModuelName=ProjectName。
 ```
