@@ -2,27 +2,28 @@
 ## 简介
 日志是基于开源组件[github.com/sirupsen/logrus](https://github.com/sirupsen/logrus)进行封装。
  
-## 目录
-pkg/log/logger
+## 核心组件目录
+github.com/qit-team/snow-core/log/logger
  
 ## 日志输出方式
 目前支持输出方式有两种：文件和标准输出。通过配置文件的参数进行控制：
 ```toml
-# file表示文件输出 stdout表示标准输出
-LogHandler = "file"  
+[Log]
+Handler = "file"  # file表示文件输出 stdout表示标准输出
 ```
 ## 日志输出目录
 当输出方式为文件，可通过配置文件的参数控制：
 ```toml
-LogDir = "/go/src/github.com/qit-team/snow/logs"
+[Log]
+Dir = "/go/src/github.com/qit-team/snow/logs"
 ```
 ## 日志输出文件
 按照天级别滚动存储，文件名格式为snow.YYYYMMDD.log
 ## 日志输出等级
 不设置默认info等级
 ```toml
-## 支持trace|debug|info|warn|error|fatal|panic
-LogLevel = "info"
+[Log]
+Level = "info" # 支持trace|debug|info|warn|error|fatal|panic
 ```
 ## 日志输出格式
 日志默认以JSON格式输出，目前也不提供外配置设置功能，因为结构化数据各利于后续日志收集分析与监控。
@@ -32,7 +33,7 @@ LogLevel = "info"
 * level 日志等级
 * type  业务场景  比如order.pay
 * msg   日志消息
-* trace_id 追踪ID，需要context.Context带有trace_id，或者gin.Context的请求头部带有X-Trace-Id
+* trace_id 追踪ID，gin.Context的请求头部带有X-Trace-Id
 * domain 请求域名，gin.Context特有
 * cip  宿主机IP，gin.Context特有
 * sip  请求来源IP，gin.Context特有
