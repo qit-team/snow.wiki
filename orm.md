@@ -2,8 +2,8 @@
 ## 简介
 目前数据库使用开源的ORM组件库：XORM。
  
-## 目录
-pkg/db
+## 组件
+github.com/qit-team/snow-core/db
 
 ## model层规划
 * app/models/model.go 基础Moel层，业务Mode层会继承它。
