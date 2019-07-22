@@ -40,7 +40,7 @@ type Queue interface {
 目前框架已经集成好Queue的组件，可以直接使用。
 ```golang
 ## 第一个参数为依赖注入的别名，第二个参数为驱动类型（目前支持redis和alimns）
-q, err := queue.GetInstance(redis.SingletonMain, queue.DriverTypeRedis)
+q, err := queue.GetQueue(redis.SingletonMain, queue.DriverTypeRedis)
 ```
 ### 注入Queue驱动
 针对topic设置相关的queue
