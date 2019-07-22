@@ -20,6 +20,7 @@ func HandleUserCreate(c *gin.Context) {
    err := genRequest(c, request)
    if err != nil {
       Error(c, errorcode.ParamError)
+      return
    }
 
    response := new(entities.UserCreateResponse)
