@@ -34,11 +34,13 @@ config.IsEnvEqual(config.ProdEnv)
 ```
 ## 示例
 ```toml
-LogHandler = "file" # 日志输出方式 file表示文件输出  stdout表示标准输出
-LogDir = "/go/src/github.com/qit-team/snow/logs" # 日志目录
-LogLevel = "debug" # 日志等级：只有大于等于此等级的日志才会输出
 Debug = true # 调试模式
 Env = "local" # local-本地 develop-开发 beta-预发布 production-线上
+
+[Log]
+Handler = "file" # 日志输出方式 file表示文件输出  stdout表示标准输出
+Dir = "/go/src/github.com/qit-team/snow/logs" # 日志目录
+Level = "debug" # 日志等级：只有大于等于此等级的日志才会输出
 
 [Db]
 Driver = "mysql" # 数据库驱动
