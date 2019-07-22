@@ -22,7 +22,7 @@ type Cache interface {
 }
 ```
   
-驱动程序只需要实现上述的缓存接口，即可作为缓存驱动引入。同时在init函数中实现cache.Register(driverType, driver)，可以实现插件式的扩展。
+驱动程序只需要实现上述的缓存接口，即可作为缓存驱动引入。同时在init函数中实现cache.Register(driverType, driver)，可以实现插件式的扩展支持，可参考github.com/qit-team/snow-core/cache/rediscache实现。
  
 ## 获取Cache对象
 ```
