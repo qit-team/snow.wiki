@@ -1,6 +1,6 @@
 
 ## 简介
-任务调度基于开源github.com/robfig/cron进行实现。
+任务调度基于开源github.com/robfig/cron进行实现。框架层面已经封装好服务启停方案，开发者只需要关注调取计划的注册和调取函数的具体逻辑。
  
 ## 目录路径
 app/console
