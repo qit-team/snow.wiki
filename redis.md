@@ -1,6 +1,6 @@
 
-## 目录
-pkg/redis
+## 核心组件目录
+github.com/qit-team/snow-core/redis
 
 ### 代码示例
 ```golang
@@ -16,10 +16,14 @@ func (p *Provider) Register(args ...interface{}) error {
    return nil
 }
 ```
-## 注入Redis对象
-要求必须先注入再获取，提供资源复用，不要直接调用New去重复实例化资源。
+## 注册Redis对象
+要求必须先注册再获取，简介的依赖注入的思想。通过将redis实例注册到容器中的一个别名上，后续使用直接通过别名从容器中获取。主要有以下几个好处：  
+- 单例模式，复用；
+- 将资源松耦合，特别方便后续单测的一些场景；
+
 ## 获取Redis对象
 ```golang
+
 ## 第一个参数为依赖注册别名，可选参数，未设置会选择默认的redis
 redis := redis.GetRedis(redis.SingletonMain)
 ```
