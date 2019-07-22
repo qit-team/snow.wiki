@@ -36,7 +36,7 @@ build/bin/snow -c stop #通过-a参数指定关闭的模式类型 http/队列/�
 ```
 
 ## 服务重启
-给进程号发送SIGHUP信号。  
+给进程号发送SIGHUP信号，目前只有HTTP服务才有实现了平滑重启。  
 
 ```
 build/bin/snow -c restart 
