@@ -27,3 +27,23 @@ sh build/shell/build.sh
 2. build/bin/snow -a cron #启动Cron定时任务服务
 3. build/bin/snow -a job  #启动队列调度服务
 ```
+
+## 脚手架
+### 升级
+```shell
+snow upgrade
+```
+
+### 帮助
+```shell
+snow -h
+```
+
+### 新建项目
+```shell
+snow new {project_name} 
+# 可选参数
+-d 指定项目的基础目录,最终生成项目的目录：-d指定的目录+project_name
+-m 指定项目的ModuleName,可以理解为就是go.mod里面的ModuleName
+-o 指定生成项目的所属用户
+```
