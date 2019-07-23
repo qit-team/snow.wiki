@@ -26,6 +26,7 @@ sh build/shell/build.sh
 1. build/bin/snow -a api  #启动Api服务
 2. build/bin/snow -a cron #启动Cron定时任务服务
 3. build/bin/snow -a job  #启动队列调度服务
+4. build/bin/snow -a command -m test  #执行名称为test的脚本任务
 ```
 
 ## 脚手架
