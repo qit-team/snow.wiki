@@ -9,7 +9,15 @@ snow框架目前提供的队列组件，支持redis和alimns驱动，可根据�
 github.com/qit-team/snow-core/queue
 
 ## 支持驱动
-目前已支持redis和alimns驱动，如RabbitMQ、kafka只需要实现如下接口即可。
+目前已支持redis和alimns驱动，如RabbitMQ、kafka只需要实现如下接口即可。  
+启动redis驱动需要再main入口引入驱动包
+```
+# redis驱动包
+_ "github.com/qit-team/snow-core/queue/redisqueue"
+
+# alimns驱动包
+_ "github.com/qit-team/snow-core/queue/alimnsqueue"
+```
 
 ## 接口设计
 ```
