@@ -17,7 +17,7 @@ func test() {
 ```
 
 ## 执行脚本
-执行命名为test的脚本
+执行命名为test的脚本任务
 ```
 build/bin/snow -a command -m test
 ```
