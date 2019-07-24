@@ -7,7 +7,7 @@ app/console/commands
 ## 注册脚本
 ```
 func RegisterCommand(c *command.Command) {
-  c.AddFunc("test", test)
+	c.AddFunc("test", test)
 }
 
 func test() {
