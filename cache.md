@@ -2,7 +2,7 @@
 ## 简介 
 snow框架目前提供的缓存驱动，只支持redis，主要是因为公司业务特性，目前基本使用redis作为缓存服务，但是框架本身可支持扩展其他驱动。
  
-## 目录
+## 核心目录
 github.com/qit-team/snow-core/cache
 
 ## 支持驱动
