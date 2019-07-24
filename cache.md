@@ -6,7 +6,10 @@ snow框架目前提供的缓存驱动，只支持redis，主要是因为公司�
 github.com/qit-team/snow-core/cache
 
 ## 支持驱动
-Redis
+目前已支持redis驱动，可自行进行插件式扩展。
+```
+_ "github.com/qit-team/snow-core/cache/rediscache"
+```
  
 ## 缓存接口设计
 ```golang
