@@ -50,7 +50,7 @@ http://gobook.io/read/github.com/go-xorm/manual-zh-CN/
 * 支持created, updated, deleted和version记录版本（即乐观锁）
  
 ## 驱动支持
-需要再main入口引入驱动包  
+需要在main入口引入驱动包  
 * Mysql: github.com/go-sql-driver/mysql
 * MyMysql: github.com/ziutek/mymysql/godrv
 * Postgres: github.com/lib/pq
