@@ -52,7 +52,7 @@ job.AddQueue(q, "topic:test1", "topic:test2")
 job.AddQueue(q)
 ```
 ## 消息入队
-目前在app/jobs包下提供了4个消息入队的方法，最终消息是以Task结构json序列化的字符串保存到消息队列中，通过队列调度服务从消息队列中取出进行json反序列化，交给对应的worker处理。
+目前在app/jobs子包下提供了4个消息入队的方法，最终消息是以Task结构json序列化的字符串保存到消息队列中，通过队列调度服务从消息队列中取出进行json反序列化，交给对应的worker处理。
 ```golang
 /**
  * 消息入队 -- 原始message
