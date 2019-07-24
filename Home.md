@@ -21,6 +21,7 @@ Welcome to the snow wiki!
   - [HTTP服务](https://github.com/qit-team/snow/wiki/http)
   - [队列调度](https://github.com/qit-team/snow/wiki/queue_worker)
   - [任务调度](https://github.com/qit-team/snow/wiki/cron)
+  - [脚本任务](https://github.com/qit-team/snow/wiki/command)
   - [Redis](https://github.com/qit-team/snow/wiki/redis)
   - [缓存](https://github.com/qit-team/snow/wiki/cache)
   - [队列](https://github.com/qit-team/snow/wiki/queue)
