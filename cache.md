@@ -34,5 +34,5 @@ cache.GetCache(diName, driverType)
 ```
 这里需要注意一下，diName是所属底层驱动类型的依赖注入别名，如果底层驱动是redis，name就是使用我们在redis资源实例中使用的依赖注入别名。
 
-## 业务缓存使用规范
+## 使用规范
 每一种业务类型的缓存，新建一个子目录，可以参考框架自带的app/caches/bannerlistcache，不同的业务统一在app/caches/cache_key.go目录定义缓存前缀的key，这样既可以实现不同业务间不会出现缓存key冲突。
