@@ -2,7 +2,7 @@
 ## 简介
 目前数据库使用开源的ORM组件库：XORM。
  
-## 组件
+## 核心包目录
 github.com/qit-team/snow-core/db
 
 ## model层规划
@@ -58,4 +58,6 @@ http://gobook.io/read/github.com/go-xorm/manual-zh-CN/
 * MsSql: github.com/denisenkom/go-mssqldb
 * MsSql: github.com/lunny/godbc
 * Oracle: github.com/mattn/go-oci8 (试验性支持)
-* ql: github.com/cznic/ql (试验性支持)
+* ql: github.com/cznic/ql (试验性支持)  
+
+需要再main入口引入驱动包
