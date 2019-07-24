@@ -84,3 +84,6 @@ job.SetConsoleLevel(work.WARN)
 ## 默认值为5
 job.SetConcurrency(10)
 ```
+
+## 详细文档
+[https://github.com/qit-team/work](https://github.com/qit-team/work)
