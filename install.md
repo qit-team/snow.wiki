@@ -55,6 +55,7 @@ snow n -h
 ### 新建Model
 ```shell
 snow model {ModelName} --dsn "root:123456@localhost:3306/test?charset=utf8mb4"
+# 假如你的数据库账号密码和IP端口与上述一致的化，可以不指定--dsn，直接指定--db即数据库名
 ```
 
 ```shell
