@@ -13,9 +13,9 @@ snow -h
 snow new {ProjectName} 
 ```
 
-查看new支持的可选参数，n是new的别名
+更多参数请看帮助
 ```shell
-snow n -h
+snow new -h
 ```
 
 ### 新建Model
@@ -26,7 +26,7 @@ snow model {ModelName} --dsn "root:123456@localhost:3306/test"
 snow model {ModelName} -db test
 ```
 
-查看model支持的可选参数，m是model的别名
+更多参数请看帮助
 ```shell
-snow m -h
+snow model -h
 ```
