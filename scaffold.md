@@ -20,8 +20,9 @@ snow n -h
 
 ### 新建Model
 ```shell
-snow model {ModelName} --dsn "root:123456@localhost:3306/test?charset=utf8mb4"
-# 假如你的数据库账号密码和IP端口与上述一致的化，可以不指定--dsn，直接指定--db即数据库名
+# dsn获取有优先级，优先取命令行--dsn传入，其次取环境变量SNOW_DSN，最后取默认值root:123456@localhost:3306/test
+snow model {ModelName} --dsn "root:123456@localhost:3306/test"
+# 可以通过指定--db即数据库名，去替换dsn中的数据库名
 snow model {ModelName} -db test
 ```
 
