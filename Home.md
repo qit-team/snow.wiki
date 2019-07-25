@@ -3,6 +3,7 @@ Welcome to the snow wiki!
 ## 文档目录
 - 【入门指南】
   - [安装](https://github.com/qit-team/snow/wiki/install)
+  - [脚手架](https://github.com/qit-team/snow/wiki/scaffold)
   - [环境配置](https://github.com/qit-team/snow/wiki/env)
   - [目录结构](https://github.com/qit-team/snow/wiki/dir)
   - [包依赖管理](https://github.com/qit-team/snow/wiki/package)
