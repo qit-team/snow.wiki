@@ -3,6 +3,11 @@
 snow upgrade
 ```
 
+### 版本
+```shell
+snow v
+```
+
 ### 帮助
 ```shell
 snow -h
