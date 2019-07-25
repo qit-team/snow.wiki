@@ -14,8 +14,8 @@ snow new {ProjectName}
 ```
 
 ```shell
-# 查看new支持的可选参数
-snow new|n -h
+# 查看new支持的可选参数，n是new的别名
+snow n -h
 ```
 
 ### 新建Model
@@ -26,6 +26,6 @@ snow model {ModelName} -db test
 ```
 
 ```shell
-# 查看model支持的可选参数
-snow model|m -h
+# 查看model支持的可选参数，m是model的别名
+snow m -h
 ```
