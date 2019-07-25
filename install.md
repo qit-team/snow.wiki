@@ -52,7 +52,7 @@ snow new --help
 
 ### 新建Model
 ```shell
-snow model {ModelName} --dsn "root:123345@localhost:3306/test?charset=utf8mb4"
+snow model {ModelName} --dsn "root:123456@localhost:3306/test?charset=utf8mb4"
 ```
 
 ```shell
