@@ -13,8 +13,8 @@ snow -h
 snow new {ProjectName} 
 ```
 
+查看new支持的可选参数，n是new的别名
 ```shell
-# 查看new支持的可选参数，n是new的别名
 snow n -h
 ```
 
@@ -25,7 +25,7 @@ snow model {ModelName} --dsn "root:123456@localhost:3306/test?charset=utf8mb4"
 snow model {ModelName} -db test
 ```
 
+查看model支持的可选参数，m是model的别名
 ```shell
-# 查看model支持的可选参数，m是model的别名
 snow m -h
 ```
