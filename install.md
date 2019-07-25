@@ -47,7 +47,9 @@ snow new {ProjectName}
 
 ```shell
 # 查看new支持的可选参数
-snow new --help
+snow new -h
+或者
+snow n -h
 ```
 
 ### 新建Model
@@ -57,5 +59,7 @@ snow model {ModelName} --dsn "root:123456@localhost:3306/test?charset=utf8mb4"
 
 ```shell
 # 查看model支持的可选参数
-snow model --help
+snow model -h
+或者
+snow m -h
 ```
