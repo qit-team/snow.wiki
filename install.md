@@ -10,7 +10,7 @@ source ~/.bash_profile
 
 ## 安装
 ```shell
-go get -u github.com/qit-team/snow/tool/snow
+go get github.com/qit-team/snow/tool/snow
 cd $GOPATH/src
 snow new snow-demo
 ```
