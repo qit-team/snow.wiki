@@ -16,6 +16,7 @@ Welcome to the snow wiki!
   - [中间件](https://github.com/qit-team/snow/wiki/middleware)
   - [控制器](https://github.com/qit-team/snow/wiki/controller)
   - [请求与响应](https://github.com/qit-team/snow/wiki/request_response)
+  - [表单验证](https://github.com/qit-team/snow/wiki/request_validator)
 - 【数据库】
   - [ORM](https://github.com/qit-team/snow/wiki/orm)
 - 【组件与服务】
