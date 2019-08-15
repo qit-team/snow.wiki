@@ -37,5 +37,6 @@ type Address struct {
 统一在GenRequest(c *gin.Context, request interface{})方法中进行自动校验，如果不符合校验规则会返回err信息给上一层，同时将被拦截字段信息输出到错误日志
 
 ## validator.v9的小技巧
-sleeping.....todo.....
-
+required无法判断字段未传值还是传0值
+比如status=0，如果传的值就等于0，被拦截掉，显然不符合实际应用
+如果要判断值，可以将字段设置为指针类型，指针类型，nil就是nil，而0值就不会被拦截
