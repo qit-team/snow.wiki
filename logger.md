@@ -64,3 +64,12 @@ logger.Panic(c context.Context, logType string, msg ...interface{})
 ## 返回*logrus.Logger，实现了通用的logger接口，可以进行非侵入的注入
 logger.GetLogger()
 ```
+
+## logger增加traceId
+```
+需要将snow-core升级到v0.1.11
+增加日志输出trace-id方便日志追踪
+如果从上游接收请求需要使用中间件middleware.GenContextKit，会将header中的X-TRACE-ID字段接收到并保存在上下文*gin.Context中
+记录日志时候调用的logger.Info的第一个参数，需要一直透传上下文*gin.Context，如果传nil，会生成新的trace-id
+在使用httputil组件时候也请透传*gin.Context，在httputil中增加逻辑在会获取上下文的trace-id字段加到header中请求下游服务
+```
