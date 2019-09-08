@@ -9,7 +9,7 @@ app/http/controllers
 我个人认为，swagger的一个优点是实时同步api与文档。另外一个优点在于方便测试和mock数据，在文档中，可以点击"Try it out" -> "Execute"来执行接口验证是否可用，同时也可以根据不同场景自己用多种数据进行边界测试。
 
 ## 如何运行
- - 使用前请先将snow框架升级 snow upgrade
+ - 使用前请先将snow框架升级 snow upgrade (v1.2.0后的version)
  - 再创建完项目后，执行snow doc
  - 然后对项目进行正常的编译和启动流程
  - 浏览器输入http://localhost:8080/swagger/index.html 即可看到文档
