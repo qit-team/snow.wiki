@@ -35,7 +35,7 @@ engineGroup := db.GetDb(db.SingletonMain)
 https://github.com/go-xorm/xorm
  
 ## XORM文档
-http://gobook.io/read/github.com/go-xorm/manual-zh-CN/
+http://gobook.io/read/gitea.com/xorm/manual-zh-CN/
 
 ## 特性
 * 支持Struct和数据库表之间的灵活映射，并支持自动同步表结构
